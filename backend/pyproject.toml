@@ -21,10 +21,10 @@ dependencies = [
     "pydantic-settings>=2.16",
     "pyjwt>=2.15.1",
     "pyyaml>=6.0.4",
-    "redis>=8.1",
+    "redis>=8.2.0",
     "sqlalchemy[asyncio]>=2.1.9",
     "structlog>=26.1.0",
-    "typer>=0.29",
+    "typer>=0.29.3",
     "uvicorn[standard]>=0.54",
 ]
 
@@ -33,7 +33,7 @@ relay = "relay.cli:app"
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170",
+    "hypothesis>=6.170.23",
     "mypy>=2.4",
     "pytest>=9.2",
     "pytest-asyncio>=1.5",

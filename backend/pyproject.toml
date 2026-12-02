@@ -25,7 +25,7 @@ dependencies = [
     "sqlalchemy[asyncio]>=2.1.9",
     "structlog>=26.1.0",
     "typer>=0.29",
-    "uvicorn[standard]>=0.54",
+    "uvicorn[standard]>=0.55.0",
 ]
 
 [project.scripts]

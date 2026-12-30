@@ -84,7 +84,7 @@ services:
       retries: 20
 
   phoenix:
-    image: arizephoenix/phoenix:version-22.0.1-nonroot@sha256:53bbfd959a5fa32680bf81607d4ba548d87a87133307c3feb9d2076e70b597ea
+    image: arizephoenix/phoenix:version-23.3.0-nonroot@sha256:f1375228d1895e5f39b67966aad718450dd4beb791bf8bfcb2ddc92f50113786
     restart: unless-stopped
     logging: *logging
     environment:
